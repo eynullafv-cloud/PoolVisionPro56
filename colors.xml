@@ -1,0 +1,7 @@
+<resources>
+    <color name="pv_bg">#101014</color>
+    <color name="pv_panel">#1B1B22</color>
+    <color name="pv_red">#E53935</color>
+    <color name="pv_text">#FFFFFF</color>
+    <color name="pv_muted">#A8A8B3</color>
+</resources>
